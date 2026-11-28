@@ -7,3 +7,6 @@ node_modules/
 
 *storybook.log
 storybook-static
+
+# Worktrees locales de Claude Code: nunca al repo (un gitlink suelto rompe el checkout de Actions)
+.claude/worktrees/
